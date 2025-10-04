@@ -1,0 +1,230 @@
+[
+    {
+        "id": "d50c1a39-0d6d-429c-954e-1c06f3f83e7b",
+        "titulo": "Teste de Envio",
+        "mensagem": "Teste de Envio",
+        "autor": "COMBAVE",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 17:42:15.744338"
+    },
+    {
+        "id": "ac7932ae-c9cd-46b5-ba6e-ac9d3d83c85a",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 17:42:20.841433"
+    },
+    {
+        "id": "836ea195-11c9-405e-aba0-008856dea675",
+        "titulo": "teste",
+        "mensagem": "teste de mensagem",
+        "autor": "COMBAVE",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 17:56:44.461314"
+    },
+    {
+        "id": "35051149-03ea-4cd6-8aaf-dcf1c631c8cc",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 17:56:51.622392"
+    },
+    {
+        "id": "a3b28d21-0ade-4bd0-8a73-1fa4ac20d7b0",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 18:03:16.463325"
+    },
+    {
+        "id": "206a8b87-40c1-400c-ae13-7174602ba588",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 18:03:23.802885"
+    },
+    {
+        "id": "fb2ce560-3e31-44c6-a912-62168ea3d49c",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 18:03:31.615291"
+    },
+    {
+        "id": "52c438a1-d171-4707-b424-fe915ad7de17",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 18:03:45.979815"
+    },
+    {
+        "id": "0d71d769-094c-4ca1-aa6e-e2e0907934e7",
+        "titulo": "",
+        "mensagem": "",
+        "autor": "",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 18:03:53.363246"
+    },
+    {
+        "id": "f43c641c-4be2-4008-961d-6ee4ce28b8e3",
+        "titulo": "teste",
+        "mensagem": "COMBAVE",
+        "autor": "COMBAVE",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:05:53.202526"
+    },
+    {
+        "id": "c36901f6-b593-4770-bc5a-9785635b9075",
+        "titulo": "TESTE",
+        "mensagem": "TESTE",
+        "autor": "TESTE",
+        "destinatarios": [
+            "Todos"
+        ],
+        "tipo_destinatario": "Todos os Membros",
+        "data_envio": "2025-10-03 18:07:34.723634"
+    },
+    {
+        "id": "6aa33937-ceec-4338-bf06-c604a5a7185b",
+        "titulo": "TESTE",
+        "mensagem": "TESTE",
+        "autor": "TESTE",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:08:52.846890"
+    },
+    {
+        "id": "004b0115-b45c-47fd-8e19-41f5fc9b0566",
+        "titulo": "TESTE",
+        "mensagem": "TESTE",
+        "autor": "TESTE",
+        "destinatarios": [
+            "WALDIR FRANCO MESQUITA JUNIOR"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:09:05.239365"
+    },
+    {
+        "id": "1c5cf6c6-31c6-4ad4-946a-587fcb521395",
+        "titulo": "TESTE",
+        "mensagem": "TESTE",
+        "autor": "TESTE",
+        "destinatarios": [
+            "WALDIR FRANCO MESQUITA JUNIOR"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:11:21.820228"
+    },
+    {
+        "id": "530dd328-35d9-4390-a761-568bc5a35df9",
+        "titulo": "FELIZ ANIVERSÁRIO",
+        "mensagem": "Tenha um feliz aniversário cheio\nde sorrisos e gargalhadas, repleto\nde paz, amor e muita alegria.\nParabéns por mais um ano de vida!",
+        "autor": "COMBAVE",
+        "destinatarios": [
+            "WALDIR FRANCO MESQUITA JUNIOR"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:12:27.738871"
+    },
+    {
+        "id": "5627f4ba-805e-4a07-a5fb-bc4336c7d87d",
+        "titulo": "TESTE",
+        "mensagem": "CULTO DE CELEBRAÇÃO",
+        "autor": "CONECT JOVEM",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:38:37.423055"
+    },
+    {
+        "id": "b6ce1c4c-ce61-42cf-abb2-ef7fd9f45b6c",
+        "titulo": "TESTE",
+        "mensagem": "CULTO DE CELEBRAÇÃO",
+        "autor": "CONECT JOVEM",
+        "destinatarios": [
+            "WALDIR FRANCO MESQUITA JUNIOR"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 18:38:53.811701"
+    },
+    {
+        "id": "26f1f13f-c963-41d2-bccf-ee9abc47f10c",
+        "titulo": "SEJA BEM VINDO",
+        "mensagem": "Seja bem vindo a COMBAVE e que neste tempo Cristo venha crescer em nós!",
+        "autor": "PASTOR WALDIR",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 19:12:51.296534"
+    },
+    {
+        "id": "836b0457-e6c1-42bb-aa1b-99989e01a25d",
+        "titulo": "SEJA BEM VINDO",
+        "mensagem": "🙌 Seja muito bem-vindo à COMBAVE!\n\nÉ com muita alegria que recebemos você em nossa família espiritual.\nSabemos que não foi por acaso que você chegou até aqui — cremos que foi a mão de Deus que te trouxe para fazer parte desta obra.\n\nNa COMBAVE, você encontrará uma igreja que:\n\nAma a presença de Deus,\n\nValoriza a comunhão,\n\nCrê no poder da Palavra,\n\nE caminha em unidade como corpo de Cristo.\n\n📖 “Assim, pois, não sois mais estrangeiros, nem forasteiros, mas concidadãos dos santos e da família de Deus.”\n— Efésios 2:19\n\nNosso desejo é que você cresça em fé, viva seu chamado e seja cheio do Espírito Santo a cada dia.\nConte conosco. Aqui, você tem uma família!\n\nMais do que membros — somos irmãos!\n\n🕊️ Bem-vindo à COMBAVE — Comunidade Batista da Vitória Eterna.",
+        "autor": "PASTOR WALDIR",
+        "destinatarios": [
+            "JHON KELVIN VIEIRA BARCELOS"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 19:14:00.913111"
+    },
+    {
+        "id": "d7ab9eac-c277-43b9-ac87-bbbef80a4921",
+        "titulo": "SEJA BEM VINDO",
+        "mensagem": "🙌 Seja muito bem vindo ao COMBAVE!\n\nÉ com muita alegria que recebemos você em nossa família espiritual. Sabemos que não foi por acaso que você chegou até aqui — cremos que foi a mão de Deus que te trouxe para fazer parte desta obra.\n\nNa COMBAVE, você encontrará uma igreja que:\n\nAma a presença de Deus,\n\nValoriza a cantar,\n\nCrê no poder da Palavra,\n\nE caminha em unidade como corpo de Cristo.\n\n📖 “Assim, pois, não sois mais estrangeiros, nem forasteiros, mas concidadãos dos santos e da família de Deus.” — Efésios 2:19\n\nNosso desejo é que você cresça em fé, viva seu chamado e esteja cheio do Espírito Santo a cada dia. Conte conosco. Aqui, você tem uma família!\n\nMais do que membros — somos irmãos!\n\n🕊️ Bem-vindo à COMBAVE — Comunidade Batista da Vitória Eterna.",
+        "autor": "PASTOR ",
+        "destinatarios": [],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 19:24:35.620675"
+    },
+    {
+        "id": "94bbbe17-8dc2-4885-8738-d300def340b9",
+        "titulo": "SEJA BEM VINDO",
+        "mensagem": "🙌 Seja muito bem vindo ao COMBAVE!\n\nÉ com muita alegria que recebemos você em nossa família espiritual. Sabemos que não foi por acaso que você chegou até aqui — cremos que foi a mão de Deus que te trouxe para fazer parte desta obra.\n\nNa COMBAVE, você encontrará uma igreja que:\n\nAma a presença de Deus,\n\nValoriza a cantar,\n\nCrê no poder da Palavra,\n\nE caminha em unidade como corpo de Cristo.\n\n📖 “Assim, pois, não sois mais estrangeiros, nem forasteiros, mas concidadãos dos santos e da família de Deus.” — Efésios 2:19\n\nNosso desejo é que você cresça em fé, viva seu chamado e esteja cheio do Espírito Santo a cada dia. Conte conosco. Aqui, você tem uma família!\n\nMais do que membros — somos irmãos!\n\n🕊️ Bem-vindo à COMBAVE — Comunidade Batista da Vitória Eterna.",
+        "autor": "PASTOR WALDIR",
+        "destinatarios": [
+            "WENDELL CHARPINEL MACHADO DINIZ"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 19:25:02.171774"
+    },
+    {
+        "id": "e8cfe7b8-7a2d-4c3b-8f9b-41ef2eabd0fc",
+        "titulo": "SEJA BEM VINDO",
+        "mensagem": "🙌 Seja muito bem vindo ao COMBAVE!\n\nÉ com muita alegria que recebemos você em nossa família espiritual. Sabemos que não foi por acaso que você chegou até aqui — cremos que foi a mão de Deus que te trouxe para fazer parte desta obra.\n\nNa COMBAVE, você encontrará uma igreja que:\n\nAma a presença de Deus,\n\nValoriza a cantar,\n\nCrê no poder da Palavra,\n\nE caminha em unidade como corpo de Cristo.\n\n📖 “Assim, pois, não sois mais estrangeiros, nem forasteiros, mas concidadãos dos santos e da família de Deus.” — Efésios 2:19\n\nNosso desejo é que você cresça em fé, viva seu chamado e esteja cheio do Espírito Santo a cada dia. Conte conosco. Aqui, você tem uma família!\n\nMais do que membros — somos irmãos!\n\n🕊️ Bem-vindo à COMBAVE — Comunidade Batista da Vitória Eterna.",
+        "autor": "PR WALDIR - COMBAVE",
+        "destinatarios": [
+            "WENDELL CHARPINEL MACHADO DINIZ"
+        ],
+        "tipo_destinatario": "Selecionar Membros",
+        "data_envio": "2025-10-03 19:46:15.685248"
+    }
+]

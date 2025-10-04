@@ -1,0 +1,37 @@
+[
+    {
+        "id": "78c97437-2239-4f33-ac5e-6dd54aa8cac9",
+        "tipo": "Saída",
+        "categoria": "Dízimo",
+        "valor": 100.0,
+        "data": "2025-10-03",
+        "descricao": "",
+        "observacoes": "",
+        "dizimista": "WALDIR FRANCO MESQUITA JUNIOR",
+        "registrado_em": "2025-10-03 15:14:37.637006"
+    },
+    {
+        "id": "646dbeca-23d9-46aa-9b64-a504f1812601",
+        "tipo": "Entrada",
+        "categoria": "Oferta",
+        "valor": 232.0,
+        "data": "2025-10-03",
+        "mes_referencia": "Outubro",
+        "descricao": "CULTO DE QUARTA",
+        "observacoes": "",
+        "dizimista": "",
+        "registrado_em": "2025-10-03 15:19:46.928396"
+    },
+    {
+        "id": "79e944d6-aa7b-4b14-9fe8-48edcd94aa17",
+        "tipo": "Saída",
+        "categoria": "Despesa",
+        "valor": 100.0,
+        "data": "2025-10-03",
+        "mes_referencia": "Outubro",
+        "descricao": "GAS DE COZINHA",
+        "observacoes": "COMPRA MARIA DE FATIMA",
+        "dizimista": "",
+        "registrado_em": "2025-10-03 15:28:38.419554"
+    }
+]

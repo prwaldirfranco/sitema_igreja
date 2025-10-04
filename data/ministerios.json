@@ -1,0 +1,16 @@
+[
+      {
+        "id": "fcff5a7d-2914-4ef1-811a-0b220d71712a",
+        "nome": "CONECT JOVEM",
+        "descricao": "GRUPO DE ADOLESCENTES",
+        "responsavel": "BRUNA MARIA",
+        "contato_responsavel": "22981810265",
+        "membros": [
+            "Gelson S De Souza",
+            "WALDIR FRANCO MESQUITA JUNIOR",
+            "BRUNA MARIA"
+        ],
+        "logo": "data/logos_ministerios\\fcff5a7d-2914-4ef1-811a-0b220d71712a.jpeg",
+        "criado_em": "2025-10-03 16:53:45.705643"
+    }
+]
